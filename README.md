@@ -1,8 +1,4 @@
-# 💫 About Me:
-🔭 I'm currently working on: Python scripting projects as an Associate at Tata Consultancy Services (TCS)<br><br>🤝 I'm looking to collaborate on: Automation, Backend Development, and Scripting projects<br><br>💡 I'm looking for help with: exploring advanced Python frameworks and automation tools<br><br>🌱 I'm currently learning: Django, REST APIs, and DevOps basics<br><br>💬 Ask me about: Python scripting, data handling, automation, and web development<br><br>⚡ Fun fact: I enjoy automating repetitive tasks to make life easier 🚀
 
-
-## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.com.linkedin.com/in/sireeshakotha) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kothasiri555@gmail.com) 
 
 # 💻 Tech Stack:
